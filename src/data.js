@@ -1,5 +1,7 @@
-export const CV = '/docs/Fakhir_Masood_Durrani_CV.pdf'
-export const LETTER_PDF = '/docs/Motivation_Letter.pdf'
+export const A = (p) => import.meta.env.BASE_URL + p.replace(/^\//, '')
+
+export const CV = A('/docs/Fakhir_Masood_Durrani_CV.pdf')
+export const LETTER_PDF = A('/docs/Motivation_Letter.pdf')
 export const EMAIL = 'fakhirmasood7@gmail.com'
 export const LINKEDIN = 'https://www.linkedin.com/in/fakhir-masood-durrani-105268306/'
 export const PHONE = '+92 305 2331367'
@@ -19,11 +21,11 @@ export const experience = [
 ]
 
 export const certs = [
-  { id: 'autocad', img: '/certs/cert-autocad.jpg', title: 'Autodesk AutoCAD Civil 3D', by: 'CED Proctorial Board · UET Peshawar (Nowshera)', note: '13 Jul – 13 Aug' },
-  { id: 'ai', img: '/certs/cert-ai.jpg', title: 'Artificial Intelligence', by: 'Digital Skills Center', note: '1-month course' },
-  { id: 'canva', img: '/certs/cert-canva.jpg', title: 'Canva Certified Creative', by: 'Digital Skills Center', note: '2-month course' },
-  { id: 'amazon', img: '/certs/cert-amazon.jpg', title: 'Amazon 3-in-1', by: 'Digital Skills Center', note: '2-month course' },
-  { id: 'english', img: '/certs/cert-english.jpg', title: 'Spoken English', by: 'Digital Skills Center', note: '1-month course' },
+  { id: 'autocad', img: A('/certs/cert-autocad.jpg'), title: 'Autodesk AutoCAD Civil 3D', by: 'CED Proctorial Board · UET Peshawar (Nowshera)', note: '13 Jul – 13 Aug' },
+  { id: 'ai', img: A('/certs/cert-ai.jpg'), title: 'Artificial Intelligence', by: 'Digital Skills Center', note: '1-month course' },
+  { id: 'canva', img: A('/certs/cert-canva.jpg'), title: 'Canva Certified Creative', by: 'Digital Skills Center', note: '2-month course' },
+  { id: 'amazon', img: A('/certs/cert-amazon.jpg'), title: 'Amazon 3-in-1', by: 'Digital Skills Center', note: '2-month course' },
+  { id: 'english', img: A('/certs/cert-english.jpg'), title: 'Spoken English', by: 'Digital Skills Center', note: '1-month course' },
 ]
 
 export const layers = [
