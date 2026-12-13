@@ -72,7 +72,7 @@ h2{font-size:clamp(44px,7vw,104px);font-weight:900;margin-bottom:28px}
 @media(max-width:860px){
 section{padding:84px max(20px,env(safe-area-inset-left)) 84px max(20px,env(safe-area-inset-right))}
 .nav nav.desk{display:none}.nav .btn.sm{margin-left:auto}
-.burger{display:grid;place-content:center;gap:7px;width:44px;height:44px;border:1px solid var(--cy)}.burger i{display:block;width:20px;height:2px;background:var(--paper);transition:.3s}
+.burger{display:none;place-content:center;gap:7px;width:44px;height:44px;border:1px solid var(--cy)}.burger i{display:block;width:20px;height:2px;background:var(--paper);transition:.3s}
 .burger.open i:first-child{transform:translateY(4.5px) rotate(45deg)}.burger.open i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
 .sheet{display:flex;flex-direction:column;gap:6px;position:fixed;inset:0;top:0;z-index:-1;padding:calc(env(safe-area-inset-top) + 90px) 28px calc(env(safe-area-inset-bottom) + 30px);background:var(--ink);overflow:auto}
 .sheet a:not(.btn){font:900 52px var(--disp);text-transform:uppercase;padding:6px 0;border-bottom:1px solid var(--line)}.sheet a span{font:12px var(--mono);color:var(--yl);margin-right:14px;vertical-align:middle}.sheet .btn{margin-top:24px;justify-content:center}
