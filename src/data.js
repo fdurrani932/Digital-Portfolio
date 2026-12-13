@@ -1,5 +1,4 @@
 export const A = (p) => import.meta.env.BASE_URL + p.replace(/^\//, '')
-
 export const CV = A('/docs/Fakhir_Masood_Durrani_CV.pdf')
 export const LETTER_PDF = A('/docs/Motivation_Letter.pdf')
 export const EMAIL = 'fakhirmasood7@gmail.com'

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useScroll, useTransform, useSpring, useMotionValueEvent, AnimatePresence } from 'framer-motion'
-import { CV, LETTER_PDF, EMAIL, LINKEDIN, PHONE, software, experience, certs, layers, projects } from './data.js'
+import { A, CV, LETTER_PDF, EMAIL, LINKEDIN, PHONE, software, experience, certs, layers, projects } from './data.js'
 
 const rise = { hidden: { opacity: 0, y: 40 }, show: { opacity: 1, y: 0, transition: { duration: .8, ease: [.2, .7, .2, 1] } } }
 const Reveal = ({ children, className, delay = 0 }) => (
@@ -84,8 +84,8 @@ function Hero() {
         <Dim w={200} label="BS CIVIL · 2.75 / 4.00" />
       </div>
       <motion.div className="xray" ref={ref} onPointerMove={move} onPointerDown={move} initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1, delay: .3 }}>
-        <img src="/img/hero-xray.jpg" alt="" className="layer" />
-        <img src="/img/hero-color.jpg" alt="Fakhir Masood in a white site helmet on a bridge construction site" className="layer reveal" />
+<img src={A('/img/hero-xray.jpg')} alt="" className="layer" />
+<img src={A('/img/hero-color.jpg')} alt="Fakhir Masood in a white site helmet on a bridge construction site" className="layer reveal" />
         <i className="ring" /><span className="tag">X-RAY · TOUCH OR MOVE</span>
       </motion.div>
       <TrussBridge />
@@ -158,7 +158,7 @@ function Experience({ openCert }) {
           <motion.article key={e.org} className={i % 2 ? 'r' : ''} initial={{ opacity: 0, x: i % 2 ? 60 : -60 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: .8, ease: [.2, .7, .2, 1] }}>
             <i className="node" />
             <time>{e.when}</time><h3>{e.role}</h3><h4>{e.org}</h4><p>{e.body}</p>
-            <div className="row"><span className="pill">{e.tag}</span>{e.cert && <button className="link" onClick={() => openCert(certs.find(c => c.id === 'internship') || { img: '/certs/internship.jpg', title: 'Internship Certificate', by: e.org })}>View certificate →</button>}</div>
+            <div className="row"><span className="pill">{e.tag}</span>{e.cert && <button className="link" onClick={() => openCert(certs.find(c => c.id === 'internship') || { img: A('/certs/internship.jpg'), title: 'Internship Certificate', by: e.org })}>View certificate →</button>}</div>
           </motion.article>))}
       </div>
       <div className="edu">
@@ -190,8 +190,8 @@ function Certs({ openCert }) {
 /* ---------- Letters ---------- */
 function Letters({ openCert }) {
   const items = [
-    { img: '/certs/internship.jpg', k: 'Internship Certificate', t: 'Hazrat Shoaib Govt. Contractor', d: 'Certified for 42 days of dedication, hard work, discipline and a strong willingness to learn.', cta: () => openCert({ img: '/certs/internship.jpg', title: 'Internship Certificate', by: 'Hazrat Shoaib Govt. Contractor, Dir Lower' }), l: 'View full size' },
-    { img: '/certs/letter-1.jpg', k: 'Motivation Letter', t: 'Letter of leadership', d: 'An application showing communication, organisation and a record of volunteering and leading college events.', href: LETTER_PDF, l: 'Open PDF' },
+    { img: A('/certs/internship.jpg'), k: 'Internship Certificate', t: 'Hazrat Shoaib Govt. Contractor', d: 'Certified for 42 days of dedication, hard work, discipline and a strong willingness to learn.', cta: () => openCert({ img: A('/certs/internship.jpg'), title: 'Internship Certificate', by: 'Hazrat Shoaib Govt. Contractor, Dir Lower' }), l: 'View full size' },
+    { img: A('/certs/letter-1.jpg'), k: 'Motivation Letter', t: 'Letter of leadership', d: 'An application showing communication, organisation and a record of volunteering and leading college events.', href: LETTER_PDF, l: 'Open PDF' },
   ]
   return (
     <section id="letters" className="letters grid-bg">
@@ -212,9 +212,9 @@ function Band() {
   const y1 = useTransform(scrollYProgress, [0, 1], [-60, 60]), y2 = useTransform(scrollYProgress, [0, 1], [60, -60])
   return (
     <section className="band" ref={ref}>
-      <motion.img style={{ y: y1 }} src="/img/survey.jpg" alt="Surveyors with a level on a bridge site" />
-      <motion.img style={{ y: y2 }} src="/img/blueprint.jpg" alt="Engineers reviewing floor plans on site" />
-      <motion.img style={{ y: y1 }} src="/img/office.jpg" alt="Fakhir at his desk in a hi-vis vest" />
+<motion.img style={{ y: y1 }} src={A('/img/survey.jpg')} alt="Surveyors with a level on a bridge site" />
+<motion.img style={{ y: y2 }} src={A('/img/blueprint.jpg')} alt="Engineers reviewing floor plans on site" />
+<motion.img style={{ y: y1 }} src={A('/img/office.jpg')} alt="Fakhir at his desk in a hi-vis vest" />
       <Crane />
     </section>
   )
