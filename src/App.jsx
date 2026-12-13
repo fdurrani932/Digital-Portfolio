@@ -163,7 +163,7 @@ function Experience({ openCert }) {
       </div>
       <div className="edu">
         <Reveal><h3>Education</h3></Reveal>
-        {[['In progress', 'BS Civil Engineering', 'UET Taxila · CGPA 2.75 / 4.00'], ['2023', 'Intermediate (HSSC)', 'Cadet College Fateh Jang · 70%'], ['2021', 'Matriculation (SSC)', 'Cadet College Fateh Jang · 98%']].map(([y, a, b], i) => (
+        {[['In progress', 'BS Civil Engineering', 'University of Engineering & Technology, Taxila'], ['2023', 'Intermediate (HSSC)', 'Cadet College Fateh Jang'], ['2021', 'Matriculation (SSC)', 'Cadet College Fateh Jang']].map(([y, a, b], i) => (
           <Reveal key={y} delay={i * .1} className="edu-row"><span>{y}</span><strong>{a}</strong><em>{b}</em></Reveal>))}
       </div>
       <div className="proj">{projects.map((p, i) => (
