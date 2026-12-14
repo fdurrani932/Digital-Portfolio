@@ -81,7 +81,7 @@ function Hero() {
         <motion.div className="cta" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1 }}>
           <a className="btn" href={CV} download>Download CV ↓</a><a className="btn ghost" href="#experience">See experience</a>
         </motion.div>
-        <Dim w={200} label="BS CIVIL · 2.75 / 4.00" />
+        <Dim w={200} label="" />
       </div>
       <motion.div className="xray" ref={ref} onPointerMove={move} onPointerDown={move} initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1, delay: .3 }}>
 <img src={A('/img/hero-xray.jpg')} alt="" className="layer" />
@@ -107,6 +107,7 @@ function Exploded() {
   const rot = useTransform(p, [0, 1], [-30, -52])
   return (
     <section id="skills" ref={ref} className="exploded">
+      {[0, 1, 2, 3, 4].map(i => <i key={i} className="snap" style={{ top: `${(.196 + i * .152) * 300}svh` }} />)}
       <div className="sticky grid-bg">
         <div className="ex-copy">
           <Eyebrow n="02">EXPLODED VIEW</Eyebrow>

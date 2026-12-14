@@ -93,3 +93,6 @@ footer{padding-bottom:env(safe-area-inset-bottom)}
 }
 @media(max-width:380px){.soft-grid{grid-template-columns:1fr}.hero h1{font-size:64px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+html{scroll-snap-type:y proximity}
+.snap{position:absolute;left:0;width:1px;height:1px;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
+.exploded{height:400vh;height:400svh}
